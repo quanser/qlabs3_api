@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xml:space="preserve"
+   viewBox="0 0 960 500"
+   width="960"
+   height="500"
+   font-family="Rubik, 'Helvetica Neue', Arial, sans-serif"
+   role="img"
+   aria-labelledby="title desc"
+   version="1.1"
+   id="svg31"
+   sodipodi:docname="qlabs_interfaces.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+   id="namedview31"
+   pagecolor="#ffffff"
+   bordercolor="#000000"
+   borderopacity="0.25"
+   inkscape:showpageshadow="2"
+   inkscape:pageopacity="0.0"
+   inkscape:pagecheckerboard="0"
+   inkscape:deskcolor="#d1d1d1"
+   inkscape:zoom="1.6503872"
+   inkscape:cx="451.40922"
+   inkscape:cy="254.18278"
+   inkscape:window-width="2560"
+   inkscape:window-height="1369"
+   inkscape:window-x="1912"
+   inkscape:window-y="-8"
+   inkscape:window-maximized="1"
+   inkscape:current-layer="svg31" />
+  <title
+   id="title">Two ways to interface with QLabs 3</title>
+  <desc
+   id="desc">Method 1: your script uses the QLabs API to spawn and control actors in QLabs 3.
+    Method 2: your curriculum or research code talks to an RT model, which simulates Quanser
+    HIL, media and communications hardware and drives the digital twins in QLabs 3. The same
+    code can also target the physical Quanser hardware.</desc>
+  <defs
+   id="defs2">
+    <marker
+   id="arrow"
+   viewBox="0 0 10 10"
+   refX="9"
+   refY="5"
+   markerWidth="8"
+   markerHeight="8"
+   orient="auto-start-reverse">
+      <path
+   d="M0,0 L10,5 L0,10 z"
+   fill="#1a1a1a"
+   id="path1" />
+    </marker>
+    <marker
+   id="arrow-grey"
+   viewBox="0 0 10 10"
+   refX="9"
+   refY="5"
+   markerWidth="8"
+   markerHeight="8"
+   orient="auto-start-reverse">
+      <path
+   d="M0,0 L10,5 L0,10 z"
+   fill="#8a8a8a"
+   id="path2" />
+    </marker>
+  </defs>
+  <rect
+   width="960"
+   height="500"
+   fill="#ffffff"
+   id="rect2" />
+  <!-- ===== QLabs 3 (drawn first so arrows sit on top) ===== -->
+  <rect
+   x="640"
+   y="5"
+   width="290"
+   height="375"
+   fill="#f4f5f7"
+   stroke="#e1e4e8"
+   stroke-width="1"
+   id="rect3" />
+  <rect
+   x="640"
+   y="5"
+   width="290"
+   height="40"
+   fill="#e31b23"
+   id="rect4" />
+  <text
+   x="785"
+   y="31"
+   text-anchor="middle"
+   font-size="18"
+   font-weight="700"
+   fill="#ffffff"
+   letter-spacing="1"
+   id="text4">QLABS 3</text>
+  <rect
+   x="665"
+   y="63"
+   width="240"
+   height="84"
+   fill="#ffffff"
+   stroke="#e1e4e8"
+   id="rect5" />
+  <rect
+   x="665"
+   y="63"
+   width="4"
+   height="84"
+   fill="#e31b23"
+   id="rect6" />
+  <text
+   x="785"
+   y="90.5"
+   text-anchor="middle"
+   font-size="16"
+   font-weight="600"
+   fill="#1a1a1a"
+   id="text6">Actors</text>
+  <text
+   x="785"
+   y="112.5"
+   text-anchor="middle"
+   font-size="13px"
+   fill="#444444"
+   id="text7"><tspan
+     sodipodi:role="line"
+     id="tspan33"
+     x="785"
+     y="112.5">Spawned and moved by the API</tspan><tspan
+     sodipodi:role="line"
+     id="tspan34"
+     x="785"
+     y="130.5">Physics implemented by QLabs</tspan></text>
+  <text
+   x="785"
+   y="213"
+   text-anchor="middle"
+   font-size="13"
+   fill="#8a8a8a"
+   id="text8">Open-world environment</text>
+  <rect
+   x="665"
+   y="270"
+   width="240"
+   height="84"
+   fill="#ffffff"
+   stroke="#e1e4e8"
+   id="rect8" />
+  <rect
+   x="665"
+   y="270"
+   width="4"
+   height="84"
+   fill="#e31b23"
+   id="rect9" />
+  <text
+   x="785"
+   y="297.5"
+   text-anchor="middle"
+   font-size="16px"
+   font-weight="600"
+   fill="#1a1a1a"
+   id="text9">Actors</text>
+  <text
+   x="785"
+   y="319.5"
+   text-anchor="middle"
+   font-size="13px"
+   fill="#444444"
+   id="text10"><tspan
+     sodipodi:role="line"
+     id="tspan1"
+     x="785"
+     y="319.5">Uses hybrid physics</tspan><tspan
+     sodipodi:role="line"
+     id="tspan2"
+     x="785"
+     y="337.5">with real-time models.</tspan></text>
+  <!-- ===== Method labels ===== -->
+  <circle
+   cx="42"
+   cy="34"
+   r="12"
+   fill="#e31b23"
+   id="circle10" />
+  <text
+   x="42"
+   y="39"
+   text-anchor="middle"
+   font-size="14"
+   font-weight="700"
+   fill="#ffffff"
+   id="text11">1</text>
+  <text
+   x="62"
+   y="40"
+   font-size="16"
+   font-weight="700"
+   fill="#1a1a1a"
+   id="text12">QLabs API</text>
+  <circle
+   cx="42"
+   cy="224"
+   r="12"
+   fill="#e31b23"
+   id="circle12" />
+  <text
+   x="42"
+   y="229"
+   text-anchor="middle"
+   font-size="14"
+   font-weight="700"
+   fill="#ffffff"
+   id="text13">2</text>
+  <text
+   x="62"
+   y="230"
+   font-size="16"
+   font-weight="700"
+   fill="#1a1a1a"
+   id="text14">Real-time (RT) model</text>
+  <!-- ===== Method 1 ===== -->
+  <rect
+   x="30"
+   y="60"
+   width="210"
+   height="90"
+   fill="#ffffff"
+   stroke="#1a1a1a"
+   stroke-width="1.5"
+   id="rect14" />
+  <text
+   x="135"
+   y="90.5"
+   text-anchor="middle"
+   font-size="16px"
+   font-weight="600"
+   fill="#1a1a1a"
+   id="text15">Your code</text>
+  <text
+   x="135"
+   y="112.5"
+   text-anchor="middle"
+   font-size="13px"
+   fill="#444444"
+   id="text16"><tspan
+     sodipodi:role="line"
+     id="tspan31"
+     x="135"
+     y="112.5">MATLAB Simulink,</tspan><tspan
+     sodipodi:role="line"
+     id="tspan32"
+     x="135"
+     y="130.5">Python, or C/C++</tspan></text>
+  <line
+   x1="240"
+   y1="105"
+   x2="318"
+   y2="105"
+   stroke="#1a1a1a"
+   stroke-width="2"
+   marker-end="url(#arrow)"
+   id="line16" />
+  <rect
+   x="320"
+   y="60"
+   width="220"
+   height="90"
+   fill="#1a1a1a"
+   id="rect16" />
+  <text
+   x="430"
+   y="90.5"
+   text-anchor="middle"
+   font-size="16px"
+   font-weight="600"
+   fill="#ffffff"
+   id="text17">QLabs 3 API</text>
+  <text
+   x="430"
+   y="112.5"
+   text-anchor="middle"
+   font-size="13"
+   fill="#ccd3de"
+   id="text18">Spawn actors procedurally</text>
+  <text
+   x="430"
+   y="130.5"
+   text-anchor="middle"
+   font-size="13"
+   fill="#ccd3de"
+   id="text19">Control non-digital-twin actors</text>
+  <line
+   x1="540"
+   y1="105"
+   x2="663"
+   y2="105"
+   stroke="#1a1a1a"
+   stroke-width="2"
+   marker-end="url(#arrow)"
+   id="line19" />
+  <!-- ===== Method 2 ===== -->
+  <rect
+   x="30"
+   y="250"
+   width="210"
+   height="125"
+   fill="#ffffff"
+   stroke="#1a1a1a"
+   stroke-width="1.5"
+   id="rect19" />
+  <text
+   x="135"
+   y="298"
+   text-anchor="middle"
+   font-size="16px"
+   font-weight="600"
+   fill="#1a1a1a"
+   id="text20">Your code</text>
+  <text
+   x="135"
+   y="320"
+   text-anchor="middle"
+   font-size="13px"
+   fill="#444444"
+   id="text22">MATLAB, Simulink,</text>
+  <text
+   x="135"
+   y="338"
+   text-anchor="middle"
+   font-size="13px"
+   fill="#444444"
+   id="text23">Python, or C/C++</text>
+  <line
+   x1="240"
+   y1="312"
+   x2="318"
+   y2="312"
+   stroke="#1a1a1a"
+   stroke-width="2"
+   marker-end="url(#arrow)"
+   id="line23" />
+  <rect
+   x="320"
+   y="250"
+   width="220"
+   height="125"
+   fill="#1a1a1a"
+   id="rect23" />
+  <text
+   x="430"
+   y="289"
+   text-anchor="middle"
+   font-size="16px"
+   font-weight="600"
+   fill="#ffffff"
+   id="text24">Digital Twin RT model</text>
+  <text
+   x="430"
+   y="311"
+   text-anchor="middle"
+   font-size="13"
+   fill="#ccd3de"
+   id="text25">Simulates HIL, media and</text>
+  <text
+   x="430"
+   y="329"
+   text-anchor="middle"
+   font-size="13"
+   fill="#ccd3de"
+   id="text26">communications hardware</text>
+  <text
+   x="430"
+   y="347"
+   text-anchor="middle"
+   font-size="13"
+   fill="#ccd3de"
+   id="text27">Runs digital twin dynamics</text>
+  <line
+   x1="540"
+   y1="312"
+   x2="663"
+   y2="312"
+   stroke="#1a1a1a"
+   stroke-width="2"
+   marker-end="url(#arrow)"
+   id="line28" />
+  <!-- Same code targets real hardware -->
+  <path
+   d="M135,375 L135,445 L318,445"
+   fill="none"
+   stroke="#8a8a8a"
+   stroke-width="2"
+   stroke-dasharray="6 5"
+   marker-end="url(#arrow-grey)"
+   id="path28" />
+  <rect
+   x="320"
+   y="410"
+   width="220"
+   height="70"
+   fill="#ffffff"
+   stroke="#8a8a8a"
+   stroke-width="1.5"
+   stroke-dasharray="6 5"
+   id="rect29" />
+  <text
+   x="430"
+   y="439.5"
+   text-anchor="middle"
+   font-size="16"
+   font-weight="600"
+   fill="#1a1a1a"
+   id="text30">Quanser hardware</text>
+  <text
+   x="430"
+   y="461.5"
+   text-anchor="middle"
+   font-size="13"
+   fill="#444444"
+   id="text31">The physical system</text>
+</svg>

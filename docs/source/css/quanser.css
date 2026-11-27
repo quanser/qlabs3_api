@@ -1,0 +1,354 @@
+/*
+ * Quanser look for sphinx_rtd_theme.
+ * Colours and fonts follow quanser.com: near-black chrome, Quanser red
+ * accents, Rubik headings.
+ */
+
+:root {
+    --q-red: #e31b23;
+    --q-red-dark: #b8141b;
+    --q-black: #0a0a0a;
+    --q-charcoal: #1a1a1a;
+    --q-charcoal-2: #262626;
+    --q-charcoal-3: #333333;
+    --q-grey-text: #ccd3de;
+    --q-grey-bg: #f4f5f7;
+    --q-grey-line: #e1e4e8;
+    --q-heading-font: "Rubik", "Helvetica Neue", Arial, sans-serif;
+    --q-body-font: "proxima-nova", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---- Base ------------------------------------------------------------ */
+
+body,
+.rst-content {
+    font-family: var(--q-body-font);
+    color: var(--q-black);
+}
+
+.wy-body-for-nav,
+.wy-nav-content-wrap {
+    background: #ffffff;
+}
+
+.wy-nav-content {
+    max-width: 960px;
+    background: #ffffff;
+}
+
+a,
+a:visited {
+    color: var(--q-red);
+}
+
+a:hover {
+    color: var(--q-red-dark);
+}
+
+/* ---- Home page banner ------------------------------------------------ */
+
+.rst-content img.q-banner {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 0 1.5em;
+}
+
+/* ---- Images inside list steps ---------------------------------------- */
+
+/* Give screenshots in numbered steps room before the next step */
+.rst-content li img {
+    display: block;
+    margin-bottom: 24px;
+}
+
+/* ---- Headings -------------------------------------------------------- */
+
+h1, h2, h3, h4, h5, h6,
+.rst-content .toctree-wrapper > p.caption {
+    font-family: var(--q-heading-font);
+    color: var(--q-black);
+}
+
+.rst-content h1 {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    padding-bottom: 0.4em;
+    border-bottom: 4px solid var(--q-red);
+}
+
+.rst-content h2 {
+    font-weight: 600;
+    margin-top: 1.6em;
+}
+
+.rst-content h3 {
+    font-weight: 600;
+    color: var(--q-red);
+}
+
+.rst-content h4 {
+    font-weight: 600;
+}
+
+/* Heading permalink icon */
+.rst-content .headerlink {
+    color: var(--q-red);
+}
+
+/* ---- Sidebar --------------------------------------------------------- */
+
+.wy-nav-side,
+.wy-side-scroll {
+    background: var(--q-charcoal);
+}
+
+/* Logo area: white band with a red rule underneath */
+.wy-side-nav-search {
+    background: #ffffff;
+    border-bottom: 4px solid var(--q-red);
+    padding-bottom: 1em;
+}
+
+.wy-side-nav-search > a img.logo,
+.wy-side-nav-search .wy-dropdown > a img.logo {
+    max-width: 85%;
+    padding: 0.4em 0;
+}
+
+.wy-side-nav-search input[type="text"] {
+    border: 1px solid var(--q-grey-line);
+    border-radius: 0;
+    font-family: var(--q-body-font);
+}
+
+.wy-side-nav-search input[type="text"]:focus {
+    border-color: var(--q-red);
+    outline: none;
+}
+
+.wy-side-nav-search > div.version {
+    color: #666666;
+}
+
+/* Section captions */
+.wy-menu-vertical header,
+.wy-menu-vertical p.caption {
+    font-family: var(--q-heading-font);
+    color: var(--q-red);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Menu links */
+.wy-menu-vertical a {
+    color: var(--q-grey-text);
+}
+
+.wy-menu-vertical a:hover {
+    background: var(--q-charcoal-2);
+    color: #ffffff;
+}
+
+/* Current page and its open subsections */
+.wy-menu-vertical li.current {
+    background: var(--q-charcoal-2);
+}
+
+.wy-menu-vertical li.current > a,
+.wy-menu-vertical li.toctree-l1.current > a {
+    background: var(--q-charcoal-3);
+    color: #ffffff;
+    border: none;
+    border-left: 4px solid var(--q-red);
+    font-weight: 600;
+}
+
+.wy-menu-vertical li.current a {
+    color: var(--q-grey-text);
+    border-right: none;
+}
+
+.wy-menu-vertical li.current a:hover {
+    background: var(--q-charcoal-3);
+    color: #ffffff;
+}
+
+.wy-menu-vertical li.toctree-l2.current > a,
+.wy-menu-vertical li.toctree-l2.current li.toctree-l3 > a,
+.wy-menu-vertical li.toctree-l3.current > a,
+.wy-menu-vertical li.toctree-l3.current li.toctree-l4 > a {
+    background: var(--q-charcoal-2);
+}
+
+.wy-menu-vertical li.current > a button.toctree-expand,
+.wy-menu-vertical a button.toctree-expand {
+    color: var(--q-grey-text);
+}
+
+.wy-menu-vertical li.on a,
+.wy-menu-vertical li.current > a:hover {
+    background: var(--q-charcoal-3);
+    color: #ffffff;
+}
+
+/* ---- Mobile top bar -------------------------------------------------- */
+
+/* !important: the theme sets this bar's background inline from
+   style_nav_header_background in conf.py */
+.wy-nav-top {
+    background: var(--q-charcoal) !important;
+    font-family: var(--q-heading-font);
+    border-bottom: 4px solid var(--q-red);
+}
+
+.wy-nav-top a,
+.wy-nav-top i {
+    color: #ffffff;
+}
+
+/* ---- Breadcrumbs and footer ------------------------------------------ */
+
+.wy-breadcrumbs li a,
+.wy-breadcrumbs li.wy-breadcrumbs-aside a {
+    color: var(--q-red);
+}
+
+footer {
+    color: #666666;
+}
+
+.rst-footer-buttons .btn {
+    border-radius: 0;
+    box-shadow: none;
+    font-family: var(--q-heading-font);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.rst-footer-buttons .btn-neutral,
+.rst-footer-buttons .btn-neutral:visited {
+    background: var(--q-red) !important;
+    color: #ffffff !important;
+    border: 1px solid var(--q-red);
+}
+
+.rst-footer-buttons .btn-neutral:hover {
+    background: var(--q-red-dark) !important;
+    border-color: var(--q-red-dark);
+}
+
+/* ---- Admonitions ----------------------------------------------------- */
+
+.rst-content .admonition,
+.rst-content .note,
+.rst-content .tip,
+.rst-content .hint,
+.rst-content .seealso,
+.rst-content .important,
+.rst-content .attention,
+.rst-content .caution,
+.rst-content .warning,
+.rst-content .danger,
+.rst-content .error {
+    background: var(--q-grey-bg);
+    border-left: 4px solid var(--q-charcoal);
+    color: var(--q-black);
+}
+
+.rst-content .admonition .admonition-title {
+    background: var(--q-charcoal);
+    color: #ffffff;
+    font-family: var(--q-heading-font);
+    font-weight: 500;
+    letter-spacing: 0.02em;
+}
+
+/* Things the reader must not miss get Quanser red */
+.rst-content .important,
+.rst-content .attention,
+.rst-content .caution,
+.rst-content .warning,
+.rst-content .danger,
+.rst-content .error {
+    border-left-color: var(--q-red);
+}
+
+.rst-content .important .admonition-title,
+.rst-content .attention .admonition-title,
+.rst-content .caution .admonition-title,
+.rst-content .warning .admonition-title,
+.rst-content .danger .admonition-title,
+.rst-content .error .admonition-title {
+    background: var(--q-red);
+}
+
+/* ---- Code ------------------------------------------------------------ */
+
+.rst-content div[class^="highlight"],
+.rst-content pre.literal-block {
+    border: 1px solid var(--q-grey-line);
+    border-left: 4px solid var(--q-charcoal);
+    background: var(--q-grey-bg);
+}
+
+.rst-content div[class^="highlight"] pre,
+.highlight {
+    background: var(--q-grey-bg);
+}
+
+.rst-content code.literal,
+.rst-content tt.literal {
+    color: var(--q-red-dark);
+    background: var(--q-grey-bg);
+    border: 1px solid var(--q-grey-line);
+    border-radius: 2px;
+}
+
+/* ---- Tables ---------------------------------------------------------- */
+
+.rst-content table.docutils thead th {
+    background: var(--q-charcoal);
+    color: #ffffff;
+    font-family: var(--q-heading-font);
+    font-weight: 500;
+    border-color: var(--q-charcoal);
+}
+
+.rst-content table.docutils:not(.field-list) tr:nth-child(2n-1) td {
+    background: var(--q-grey-bg);
+}
+
+/* ---- sphinx-tabs ----------------------------------------------------- */
+
+.sphinx-tabs-tab {
+    font-family: var(--q-heading-font);
+    color: var(--q-black);
+}
+
+.sphinx-tabs-tab[aria-selected="true"] {
+    border-top: 3px solid var(--q-red);
+    color: var(--q-red);
+}
+
+.sphinx-tabs-tab:hover {
+    color: var(--q-red);
+}
+
+/* ---- sphinx-design --------------------------------------------------- */
+
+.sd-card {
+    border-radius: 0;
+    border-top: 3px solid var(--q-red);
+}
+
+.sd-btn-primary,
+.sd-bg-primary {
+    background-color: var(--q-red) !important;
+    border-color: var(--q-red) !important;
+}
+
+.sd-text-primary {
+    color: var(--q-red) !important;
+}

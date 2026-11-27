@@ -79,7 +79,10 @@ html_theme = 'sphinx_rtd_theme' #'stanford_theme'
 # so a file named "default.css" will overwrite the builtin "default.css".
 #html_theme_path = [sphinx_theme.get_html_theme_path('stanford_theme')]
 html_static_path = ['css'] #previously _static
-#html_css_files = [ 'css']
+html_css_files = [
+    'https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap',
+    'quanser.css',
+]
 html_theme_options = {
     'style_nav_header_background': 'white', #'#e21b22',
     'logo_only': True

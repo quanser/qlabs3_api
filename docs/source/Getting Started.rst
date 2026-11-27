@@ -1,46 +1,46 @@
-.. _Get Started:
+.. _Getting Started:
 
-***********
-Get Started
-***********
+***************
+Getting Started
+***************
 
 Installation / Set Up
 =====================
 
 #.
-    Create an account on
-    `Portal <https://portal.quanser.com/Accounts/Login?returnUrl=/>`__ with
-    the email from your institution.
+    Download and install the most recent version of QUARC.
 
-    .. tip:: Check the box "Remember Me" for QLabs to remember your account
+    .. tip:: If you want to use the Quanser Python API's, be sure to select them in the install options. C/C++ API's are always installed.
 
 #.
-    Download Quanser Interactive Labs
+    Download and install Quanser Interactive Labs: 
 
-    .. note::
-        All available content should be available to you on the main screen.
-        If something is missing, try logging out and logging back in again.
-    
-    .. attention::
-        Alternatively, the below installers are only needed for Python-only 
-        Quanser Interactive Labs users, who do not intend to use Quanser 
-        Interactive Labs with MATLAB® Simulink® and do not intend to use 
-        Quanser virtual and physical systems on the same machine 
-        (with QUARC). 
-
-        Virtual-Only Python-Only Quanser Interactive Labs Download Links:
-        | :download:`Windows Download <https://download.quanser.com/qlabs/latest/Install QLabs.exe>`
-        | :download:`macOS Download <https://download.quanser.com/qlabs/latest/QLabs_Installer_mac64.zip>`
-
-        On Linux computers, both the Quanser Interactive Labs for Linux and the Quanser SDK for Linux can be installed at the same time by running the commands shown on the Linux tab below.
+        | :download:`Windows x86 Download <https://www.quanser.com>`
+        | :download:`Ubuntu x86 Download <https://www.quanser.com>`
+        | :download:`macOS Download <https://www.quanser.com>`
 
 #.  
-    Open Quanser Interactive Labs and log in.
+    Open Quanser Interactive Labs. If you have never used QLabs 3 before, only
+    a small number of scenario files may be available to you, and you may
+    receive a notification that you do not have have any license keys. Click
+    the key icon in the upper right to open the license manager.
+
+    .. image:: pictures/qlabs_getting_started_main_menu.svg
+       :alt: You may receive a notification if you do not have any active license
+             keys.  Click the key icon in the upper right to open the license manager.
+       :width: 100%
+
+
 #.
-    Scroll using a mouse wheel or the arrow keys on either side of the screen
-    to the product of choice.
-    Alternatively you can also right-click and drag left/right to scroll
-    through available modules.
+    Click the Add License button. This will open a dialog box where you can
+    enter a description of your choosing, and a key which will be provided to you
+    by your system administrator.  Once you click okay, the key will be validated
+    with the license server and new content will be unlocked.
+
+    .. image:: pictures/qlabs_getting_started_add_license.svg
+       :alt: You may receive a notification if you do not have any active license
+             keys.  Click the key icon in the upper right to open the license manager.
+       :width: 100%    
 
 #.
     Click on the product of choice and select the workspace of choice. Note
