@@ -84,7 +84,7 @@ html_theme_options = {
     'style_nav_header_background': 'white', #'#e21b22',
     'logo_only': True
 }
-html_logo = 'pictures/QL.png'
+html_logo = 'pictures/Quanser_Logo.png'
 
 sphinx_tabs_disable_tab_closing = True
 
