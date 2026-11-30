@@ -1,9 +1,9 @@
 .. Quanser Academic Applications Team - QLabs Documentation, created by
    sphinx-quickstart on Tue May 31 16:06:23 2022.
 
-.. image:: pictures/Banner_QLabs3.png
+.. image:: pictures/qlabs_logo_animated.svg
    :alt: Quanser Interactive Labs
-   :width: 100%
+   :width: 50%
    :class: q-banner
 
 Quanser Interactive Labs 3 Documentation
@@ -66,11 +66,11 @@ Contents
 .. toctree::
     :maxdepth: 2
 
-    Getting Started.rst
-    User Interface.rst
-    Actors.rst
-    API.rst
-    Code Style.rst
+    getting_started.rst
+    user_interface.rst
+    actors.rst
+    api.rst
+    code_style.rst
 
 * :ref:`genindex`
 
