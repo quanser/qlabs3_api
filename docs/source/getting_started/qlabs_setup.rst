@@ -33,7 +33,7 @@ QLabs Setup
 #.
     Click the Add License button. This will open a dialog box where you can
     enter a description of your choosing, and a key which will be provided to you
-    by your system administrator.  Once you click Apply, the key will be validated
+    by your course coordinator.  Once you click Apply, the key will be validated
     with the license server and new content will be unlocked.
 
     .. image:: pictures/add_license.svg
@@ -58,6 +58,6 @@ QLabs Setup
 
 .. important::
     If a scenario contains content that you are not licensed for, then the scenario will
-    not be visible on the main screen and cannot be loaded.  Contact your system adminstrator 
+    not be visible on the main screen and cannot be loaded.  Contact your course coordinator 
     to confirm you have the required license key.
     

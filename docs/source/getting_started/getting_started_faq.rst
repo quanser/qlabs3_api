@@ -26,14 +26,14 @@ Why does QLabs say I don't have any license keys?
 The first time you open QLabs 3, only a small number of scenarios are
 available until you add a license key. Click the key icon in the upper right
 to open the license manager, click **Add License**, enter the key provided by
-your system administrator, and click **Apply**. See :ref:`QLabs_Setup` for
+your course coordinator, and click **Apply**. See :ref:`QLabs_Setup` for
 screenshots of each step.
 
 
 Where do I get a license key?
 =============================
 
-License keys are provided by your system administrator.
+License keys are provided by your course coordinator.
 
 
 Why does a module show a Download button instead of opening?
@@ -61,9 +61,9 @@ Python 3.13 or newer. When installing Python, check the box that says
 Do I need QUARC, or is the Quanser SDK enough?
 ==============================================
 
-If you are using Python or C/C++ then the Quanser SDK is all you need.  If you
-are using Matlab or Simulink, then you will need QUARC.  If you already own
-QUARC, that includes all the content from the SDK so the SDK should not also 
+If you are using Python or C/C++ then the Quanser SDK is all you need.  
+If you are also using MATLAB Simulink with physical hardware, then you need QUARC.  If you already have
+a recent enough version of QUARC installed, that includes all the content from the Quanser SDK, so the Quanser SDK should not also 
 be installed.
 
 

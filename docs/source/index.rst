@@ -18,7 +18,7 @@ documentation for how to customize your environment.
 .. attention:: **Looking for Hardware Documentation?**
    If you are looking for courseware or other hardware documentation for using
    the physical studio (hardware) please check out the `website
-   <https://www.quanser.com//>`_.
+   <https://www.quanser.com/>`_.
 
 Design Philosophy
 =================
@@ -27,9 +27,9 @@ with digital twins of Quanser hardware using the same code for targeting hardwar
 There are two ways to interact with QLabs. The first is to use the API described
 in this documentation to communicate directly with the actors placed in QLabs.
 This is usually done for spawning new actors procedurally, or manipulating non-digital
-twin actors. The second method is using a real-time (RT) model. The RT models simulate Quanser
+twin actors. The second method is using a Real-Time (RT) model. The RT models simulate Quanser
 HIL, media, and communications hardware for highspeed control loops so you can use
-the same curriculum or research code from Matlab, Simulink, Python, or C/C++. The 
+the same curriculum or research code from MATLAB, Simulink, Python, or C/C++. The 
 RT model implements the digital twin dynamics and interfaces with QLabs. 
 Pre-compiled digital twin models are provided with curriculum content, or you can develop your own RT
 model.
